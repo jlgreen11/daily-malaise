@@ -4,55 +4,103 @@
     <title>THE DAILY MALAISE</title>
     <link>https://jlgreen11.github.io/daily-malaise/</link>
     <description>The only front page you can tune. A crisis of confidence, every thirty minutes.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 20:39:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:19:28 +0000</lastBuildDate>
     <atom:link href="https://jlgreen11.github.io/daily-malaise/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>TODAY'S WIRE: 85% GRIM / 15% ROSY — 11% TRUMP ON THE FRONT PAGE, 9% ON THE FULL WIRE</title>
+      <title>TODAY'S WIRE: 87% GRIM / 13% ROSY — 7% TRUMP ON THE FRONT PAGE, 8% ON THE FULL WIRE</title>
       <link>https://jlgreen11.github.io/daily-malaise/</link>
       <guid isPermaLink="false">stat-2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Dozens of Trump nominees confirmed before GOP loses Senate majority (CBS)</title>
-      <link>https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/</link>
-      <guid isPermaLink="false">https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/</guid>
-      <pubDate>Sun, 20 Dec 2026 18:58:01 +0000</pubDate>
+      <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 22:19:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lebanon’s PM reacts after shooting death at Hezbollah protest (AL JAZEERA)</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 23:32:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Indian mine blast death toll rises to 50 as rescue enters final phase (AL JAZEERA)</title>
+      <link>https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 22:28:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations (THE HILL)</title>
+      <link>https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/</link>
+      <guid isPermaLink="false">https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/</guid>
+      <pubDate>Sun, 20 Dec 2026 20:48:10 +0000</pubDate>
     </item>
     <item>
       <title>Beirut shooting leaves one person dead after Hezbollah rally (AL JAZEERA)</title>
       <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss</link>
       <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 19:32:58 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:32:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Debbie Dingell warns Gavin Newsom's California record won't impress voters ahead of possible 2028 launch (FOX)</title>
+      <link>https://www.foxnews.com/media/debbie-dingell-warns-gavin-newsoms-california-record-wont-impress-voters-ahead-possible-2028-launch</link>
+      <guid isPermaLink="false">https://www.foxnews.com/media/debbie-dingell-warns-gavin-newsoms-california-record-wont-impress-voters-ahead-possible-2028-launch</guid>
+      <pubDate>Sun, 20 Dec 2026 23:24:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ignore death crosses and other nonsense — signs of market resilience are everywhere (CNBC)</title>
+      <link>https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:45:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping (FOX)</title>
+      <link>https://www.foxnews.com/us/four-arrests-mark-sharp-turn-probe-florida-commissioners-son-shot-dead-inside-tent-while-camping</link>
+      <guid isPermaLink="false">https://www.foxnews.com/us/four-arrests-mark-sharp-turn-probe-florida-commissioners-son-shot-dead-inside-tent-while-camping</guid>
+      <pubDate>Sun, 20 Dec 2026 22:35:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning (FOX)</title>
+      <link>https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning</link>
+      <guid isPermaLink="false">https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning</guid>
+      <pubDate>Sun, 20 Dec 2026 23:02:03 +0000</pubDate>
     </item>
     <item>
       <title>US Senate fails to pass defence policy budget maybe breaking 65-year streak (AL JAZEERA)</title>
       <link>https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss</link>
       <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 20:01:24 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:01:23 +0000</pubDate>
     </item>
     <item>
-      <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC)</title>
+      <title>Minnie Driver rocks striped swimsuit in Mexico four months after car crash in France (FOX)</title>
+      <link>https://www.foxnews.com/entertainment/minnie-driver-rocks-striped-swimsuit-mexico-four-months-after-car-crash-france</link>
+      <guid isPermaLink="false">https://www.foxnews.com/entertainment/minnie-driver-rocks-striped-swimsuit-mexico-four-months-after-car-crash-france</guid>
+      <pubDate>Sun, 20 Dec 2026 23:58:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC US)</title>
       <link>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 17:57:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 15:50:31 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:57:08 +0000</pubDate>
     </item>
     <item>
       <title>Shots fired at Hezbollah supporters in Beirut, at least 1 killed (FRANCE 24)</title>
       <link>https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</link>
       <guid isPermaLink="false">https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</guid>
-      <pubDate>Sun, 20 Dec 2026 15:37:01 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 15:37:00 +0000</pubDate>
     </item>
     <item>
       <title>Senate approves AI chip export control bills amid Nvidia scandal, sends to House (CNBC)</title>
       <link>https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html</link>
       <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html</guid>
-      <pubDate>Sun, 20 Dec 2026 20:06:15 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:06:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war (AL JAZEERA)</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 20:47:08 +0000</pubDate>
     </item>
     <item>
       <title>Lebanon: Hezbollah stages large anti-government protest in Beirut (DW)</title>
@@ -61,34 +109,64 @@
       <pubDate>Sun, 20 Dec 2026 15:40:00 +0000</pubDate>
     </item>
     <item>
-      <title>Cuba warns against US invasion: Will Trump topple its communist government? (AL JAZEERA)</title>
-      <link>https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 15:29:29 +0000</pubDate>
+      <title>Skipping one everyday food could raise your disease risk, major study warns (FOX)</title>
+      <link>https://www.foxnews.com/health/skipping-one-everyday-food-could-raise-disease-risk-study-warns</link>
+      <guid isPermaLink="false">https://www.foxnews.com/health/skipping-one-everyday-food-could-raise-disease-risk-study-warns</guid>
+      <pubDate>Sun, 20 Dec 2026 23:34:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people (GUARDIAN)</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb</link>
+      <guid isPermaLink="false">https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb</guid>
+      <pubDate>Sun, 20 Dec 2026 23:32:03 +0000</pubDate>
     </item>
     <item>
       <title>Massie suggests 2028 GOP nominee must condemn Iran war to win (THE HILL)</title>
       <link>https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/</link>
       <guid isPermaLink="false">https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/</guid>
-      <pubDate>Sun, 20 Dec 2026 20:10:19 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:10:18 +0000</pubDate>
     </item>
     <item>
-      <title>Costco's prepared foods ranked best to worst — and dead last is an oily comfort-food flop (FOX)</title>
-      <link>https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop</link>
-      <guid isPermaLink="false">https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop</guid>
-      <pubDate>Sun, 20 Dec 2026 17:34:53 +0000</pubDate>
+      <title>Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them (NPR)</title>
+      <link>https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai</guid>
+      <pubDate>Mon, 21 Dec 2026 00:08:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dozens of Trump nominees confirmed before GOP loses Senate majority (CBS)</title>
+      <link>https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/</guid>
+      <pubDate>Sun, 20 Dec 2026 18:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stanford student uses AI to reconstruct and organize shredded documents (CBS)</title>
+      <link>https://www.cbsnews.com/video/stanford-student-uses-ai-reconstruct-organize-shredded-documents/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/video/stanford-student-uses-ai-reconstruct-organize-shredded-documents/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon (SKY)</title>
+      <link>https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239</link>
+      <guid isPermaLink="false">https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239</guid>
+      <pubDate>Sun, 20 Dec 2026 17:57:00 +0000</pubDate>
     </item>
     <item>
       <title>Seven arrested after teenager injured in suspected shooting (BBC US)</title>
       <link>https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 12:31:32 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 12:31:31 +0000</pubDate>
     </item>
     <item>
-      <title>Maldives says it has documents showing historic claim to Chagos Islands (BBC)</title>
+      <title>Maldives says it has documents showing historic claim to Chagos Islands (BBC US)</title>
       <link>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 13:11:24 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 13:11:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 21:06:14 +0000</pubDate>
     </item>
     <item>
       <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport (DW)</title>
@@ -97,100 +175,22 @@
       <pubDate>Sun, 20 Dec 2026 19:04:00 +0000</pubDate>
     </item>
     <item>
+      <title>Titans' Carnell Tate misses out on chance at NFL rookie record after suffering ankle injury against Colts (FOX)</title>
+      <link>https://www.foxnews.com/outkick-sports/titans-carnell-tate-misses-nfl-rookie-record-ankle-injury-colts</link>
+      <guid isPermaLink="false">https://www.foxnews.com/outkick-sports/titans-carnell-tate-misses-nfl-rookie-record-ankle-injury-colts</guid>
+      <pubDate>Sun, 20 Dec 2026 20:50:59 +0000</pubDate>
+    </item>
+    <item>
       <title>Anthropic's critics say it's trying to keep the next AI breakthrough for itself (AXIOS)</title>
       <link>https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai</link>
       <guid isPermaLink="false">https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai</guid>
-      <pubDate>Sun, 20 Dec 2026 15:39:06 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 15:39:05 +0000</pubDate>
     </item>
     <item>
       <title>More than 60 Palestinians arrested in Israeli raids on occupied West Bank (AL JAZEERA)</title>
       <link>https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss</link>
       <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 18:37:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jordan executes three men over deadly church shooting (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 11:32:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sen. Bernie Sanders says voters said they "don't want to give Trump more money" for Iran war (CBS)</title>
-      <link>https://www.cbsnews.com/video/sen-bernie-sanders-says-voters-said-they-dont-want-to-give-trump-more-money-for-iran-war/</link>
-      <guid isPermaLink="false">https://www.cbsnews.com/video/sen-bernie-sanders-says-voters-said-they-dont-want-to-give-trump-more-money-for-iran-war/</guid>
-      <pubDate>Sun, 20 Dec 2026 17:15:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>'Dunesday' helps smash US box office record with $465m weekend (BBC US)</title>
-      <link>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 20:05:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fourth baby dies from severe cold in Gaza (AL JAZEERA)</title>
-      <link>https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 16:02:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drone strikes kill dozens in Sudan displacement camp, UN says (FRANCE 24)</title>
-      <link>https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</link>
-      <guid isPermaLink="false">https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</guid>
-      <pubDate>Sun, 20 Dec 2026 17:53:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea (AL JAZEERA)</title>
-      <link>https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 16:46:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal (THE HILL)</title>
-      <link>https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/</link>
-      <guid isPermaLink="false">https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/</guid>
-      <pubDate>Sun, 20 Dec 2026 17:32:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’ (GUARDIAN)</title>
-      <link>https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle</link>
-      <guid isPermaLink="false">https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle</guid>
-      <pubDate>Sun, 20 Dec 2026 17:27:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Congress rushes to tighten AI export controls in aftermath of Nvidia investigations (ABC)</title>
-      <link>https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299</link>
-      <guid isPermaLink="false">https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299</guid>
-      <pubDate>Sun, 20 Dec 2026 20:21:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic to block Claude from being used to pretrain new AI models (CNBC)</title>
-      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
-      <pubDate>Sun, 20 Dec 2026 19:30:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16 (CNBC)</title>
-      <link>https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html</guid>
-      <pubDate>Sun, 20 Dec 2026 16:30:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise (GUARDIAN)</title>
-      <link>https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions</link>
-      <guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions</guid>
-      <pubDate>Sun, 20 Dec 2026 15:28:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump’s Iran dilemma: Is ‘no war, no peace’ working? (AL JAZEERA)</title>
-      <link>https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 15:16:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Explosion near Tehran kills two in suspected assassination (AL JAZEERA)</title>
-      <link>https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 14:58:41 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:37:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
