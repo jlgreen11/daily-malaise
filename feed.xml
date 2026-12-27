@@ -4,61 +4,97 @@
     <title>THE DAILY MALAISE</title>
     <link>https://jlgreen11.github.io/daily-malaise/</link>
     <description>The only front page you can tune. A crisis of confidence, every thirty minutes.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 02:45:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:00:56 +0000</lastBuildDate>
     <atom:link href="https://jlgreen11.github.io/daily-malaise/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>TODAY'S WIRE: 98% GRIM / 2% ROSY — 0% TRUMP ON THE FRONT PAGE, 3% ON THE FULL WIRE</title>
+      <title>TODAY'S WIRE: 95% GRIM / 5% ROSY — 2% TRUMP ON THE FRONT PAGE, 2% ON THE FULL WIRE</title>
       <link>https://jlgreen11.github.io/daily-malaise/</link>
-      <guid isPermaLink="false">stat-2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">stat-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>Boko Haram attack kills dozens of Chadian soldiers (NPR)</title>
-      <link>https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers</link>
-      <guid isPermaLink="false">https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers</guid>
-      <pubDate>Sat, 26 Dec 2026 11:32:03 +0000</pubDate>
+      <title>Hezbollah's top military commander killed in Israeli air strike (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 06:48:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nine people killed in crush at Cameroon stadium before Tiakola concert (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 07:26:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Four killed in helicopter crash in Nepal (DW)</title>
+      <link>https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf</guid>
+      <pubDate>Sun, 27 Dec 2026 09:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 08:33:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hezbollah confirms death of chief of staff in Israeli strike (FRANCE 24)</title>
+      <link>https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike</link>
+      <guid isPermaLink="false">https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike</guid>
+      <pubDate>Sun, 27 Dec 2026 09:32:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israel kills Hezbollah chief of staff in strike south of Beirut (DW)</title>
+      <link>https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf</guid>
+      <pubDate>Sun, 27 Dec 2026 06:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hezbollah says top commander killed in Israeli strike near Beirut (GUARDIAN)</title>
+      <link>https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire</link>
+      <guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire</guid>
+      <pubDate>Sun, 27 Dec 2026 05:40:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scores injured as pro-Netanyahu protesters clash with Israeli police (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 09:14:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israeli minister to hold emergency meeting with PM after latest night of violent protests (GUARDIAN)</title>
+      <link>https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent</link>
+      <guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent</guid>
+      <pubDate>Sun, 27 Dec 2026 09:45:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bunnings warns all online customers they may have been affected in cyber-attack (GUARDIAN)</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack</link>
+      <guid isPermaLink="false">https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack</guid>
+      <pubDate>Sun, 27 Dec 2026 04:26:41 +0000</pubDate>
     </item>
     <item>
       <title>Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike (THE HILL)</title>
       <link>https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/</link>
       <guid isPermaLink="false">https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:23:35 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 00:23:37 +0000</pubDate>
     </item>
     <item>
-      <title>Finland accuses Russia of new airspace violation, days after shooting down suspected missile (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 16:48:08 +0000</pubDate>
+      <title>Photos: Chaos lingers at Beirut airport despite road reopening efforts (AL JAZEERA)</title>
+      <link>https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:32 +0000</pubDate>
     </item>
     <item>
-      <title>Scores injured as Pro-Netanyahu protesters clash with Israeli police (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 27 Dec 2026 00:40:13 +0000</pubDate>
+      <title>One killed as two trains collide in northern Egypt (AL JAZEERA)</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 06:59:15 +0000</pubDate>
     </item>
     <item>
-      <title>Hezbollah's top military commander targeted in air strike, Israel says (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 27 Dec 2026 00:38:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Korean food is having a global moment - but is struggling at home (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 23:05:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 13:05:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israel says it targeted Hezbollah's chief of staff in strike (CBS)</title>
-      <link>https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/</link>
-      <guid isPermaLink="false">https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/</guid>
-      <pubDate>Sat, 26 Dec 2026 22:32:03 +0000</pubDate>
+      <title>Why Sheikh Hasina wants to return to Bangladesh despite a death sentence (AL JAZEERA)</title>
+      <link>https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 07:17:05 +0000</pubDate>
     </item>
     <item>
       <title>DR Congo: Ebola outbreak death toll tops 7,000 (DW)</title>
@@ -67,130 +103,94 @@
       <pubDate>Sat, 26 Dec 2026 10:48:00 +0000</pubDate>
     </item>
     <item>
+      <title>Serbia votes for president in shadow of factory blasts (DW)</title>
+      <link>https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf</guid>
+      <pubDate>Sun, 27 Dec 2026 09:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deadlock, denial and disowning war: how international law was undermined in 2026 (GUARDIAN)</title>
+      <link>https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026</link>
+      <guid isPermaLink="false">https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Serbia votes in presidential election in the wake of deadly factory blasts (NPR)</title>
+      <link>https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts</guid>
+      <pubDate>Sun, 27 Dec 2026 07:31:31 +0000</pubDate>
+    </item>
+    <item>
       <title>Nigeria: At least 20 women killed in second Christmas stampede (DW)</title>
       <link>https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf</link>
       <guid isPermaLink="false">https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf</guid>
       <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts (FOX)</title>
-      <link>https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts</link>
-      <guid isPermaLink="false">https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts</guid>
-      <pubDate>Sat, 26 Dec 2026 23:27:44 +0000</pubDate>
+      <title>Israeli protest against new government turns violent as Eisenkot warns against incitement (NPR)</title>
+      <link>https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement</guid>
+      <pubDate>Sun, 27 Dec 2026 04:25:22 +0000</pubDate>
     </item>
     <item>
-      <title>Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite (FOX)</title>
-      <link>https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite</link>
-      <guid isPermaLink="false">https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite</guid>
-      <pubDate>Sun, 27 Dec 2026 02:11:01 +0000</pubDate>
+      <title>Live: Lebanese authorities report series of Israeli strikes in east, outside warning are (FRANCE 24)</title>
+      <link>https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut</link>
+      <guid isPermaLink="false">https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut</guid>
+      <pubDate>Sun, 27 Dec 2026 06:03:20 +0000</pubDate>
     </item>
     <item>
-      <title>EU, NATO leaders stand behind Finland after shooting down Russian missile (THE HILL)</title>
-      <link>https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/</link>
-      <guid isPermaLink="false">https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/</guid>
-      <pubDate>Sat, 26 Dec 2026 19:39:27 +0000</pubDate>
+      <title>Vinyl revival: UK record sales on track to have risen by up to 10% this year (GUARDIAN)</title>
+      <link>https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format</link>
+      <guid isPermaLink="false">https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:47 +0000</pubDate>
     </item>
     <item>
-      <title>'There is video evidence' of fatal police shooting of Utah woman, police chief says (ABC)</title>
-      <link>https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720</link>
-      <guid isPermaLink="false">https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720</guid>
-      <pubDate>Sun, 27 Dec 2026 01:27:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 27 Dec 2026 00:03:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iran war live: Israel claims killing Hezbollah official; Iraq on high alert (AL JAZEERA)</title>
-      <link>https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach (GUARDIAN)</title>
-      <link>https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack</link>
-      <guid isPermaLink="false">https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack</guid>
-      <pubDate>Sun, 27 Dec 2026 01:57:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Four killed, including three children, in stabbing in Florida apartment (ABC)</title>
-      <link>https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590</link>
-      <guid isPermaLink="false">https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590</guid>
-      <pubDate>Sat, 26 Dec 2026 22:10:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Large protest against new government in Israel erupts into ‘severe violence’ (GUARDIAN)</title>
-      <link>https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent</link>
-      <guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent</guid>
-      <pubDate>Sun, 27 Dec 2026 01:52:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific' (FOX)</title>
-      <link>https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific</link>
-      <guid isPermaLink="false">https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific</guid>
-      <pubDate>Sat, 26 Dec 2026 22:36:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>How the death of bowl season stole another holiday tradition from college football fans (FOX)</title>
-      <link>https://www.foxnews.com/outkick-sports/death-bowl-season-stole-another-holiday-tradition-college-football-fans</link>
-      <guid isPermaLink="false">https://www.foxnews.com/outkick-sports/death-bowl-season-stole-another-holiday-tradition-college-football-fans</guid>
-      <pubDate>Sat, 26 Dec 2026 22:10:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>More than 7,000 dead in DR Congo Ebola outbreak, government data shows (SKY)</title>
-      <link>https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472</link>
-      <guid isPermaLink="false">https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472</guid>
-      <pubDate>Sat, 26 Dec 2026 10:42:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 20:45:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Watch: Landslide captured on CCTV in Indonesia (BBC)</title>
-      <link>https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 20:33:37 +0000</pubDate>
+      <title>Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns (GUARDIAN)</title>
+      <link>https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor</link>
+      <guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor</guid>
+      <pubDate>Sun, 27 Dec 2026 07:15:19 +0000</pubDate>
     </item>
     <item>
       <title>The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights' (BBC US)</title>
       <link>https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 27 Dec 2026 00:30:37 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 07:13:11 +0000</pubDate>
     </item>
     <item>
-      <title>Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends (FRANCE 24)</title>
-      <link>https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends</link>
-      <guid isPermaLink="false">https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends</guid>
-      <pubDate>Sat, 26 Dec 2026 21:11:33 +0000</pubDate>
+      <title>Israel says it targeted Hezbollah's chief of staff in strike (CBS)</title>
+      <link>https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/</link>
+      <guid isPermaLink="false">https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/</guid>
+      <pubDate>Sun, 27 Dec 2026 04:50:14 +0000</pubDate>
     </item>
     <item>
-      <title>Ukraine: Zelenskyy warns of large Russian strikes before New Year (DW)</title>
-      <link>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</guid>
-      <pubDate>Sat, 26 Dec 2026 17:10:00 +0000</pubDate>
+      <title>Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire (BBC)</title>
+      <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 13:05:16 +0000</pubDate>
     </item>
     <item>
-      <title>Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC (BBC)</title>
-      <link>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 19:03:59 +0000</pubDate>
+      <title>EU, NATO leaders stand behind Finland after shooting down Russian missile (THE HILL)</title>
+      <link>https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/</link>
+      <guid isPermaLink="false">https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/</guid>
+      <pubDate>Sat, 26 Dec 2026 19:39:29 +0000</pubDate>
     </item>
     <item>
-      <title>Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death (FOX)</title>
-      <link>https://www.foxnews.com/media/incoming-dem-socialist-slammed-appearing-criticize-police-jacky-liang-death</link>
-      <guid isPermaLink="false">https://www.foxnews.com/media/incoming-dem-socialist-slammed-appearing-criticize-police-jacky-liang-death</guid>
-      <pubDate>Sat, 26 Dec 2026 19:56:27 +0000</pubDate>
+      <title>Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts (FOX)</title>
+      <link>https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts</link>
+      <guid isPermaLink="false">https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts</guid>
+      <pubDate>Sat, 26 Dec 2026 23:27:46 +0000</pubDate>
     </item>
     <item>
-      <title>Israel hits ‘military target’ near Beirut in worst breach of June ceasefire (GUARDIAN)</title>
-      <link>https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire</link>
-      <guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire</guid>
-      <pubDate>Sat, 26 Dec 2026 21:51:28 +0000</pubDate>
+      <title>Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite (FOX)</title>
+      <link>https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite</link>
+      <guid isPermaLink="false">https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite</guid>
+      <pubDate>Sun, 27 Dec 2026 02:11:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rare The Hobbit book found in charity shop sells for £5,200 (BBC US)</title>
+      <link>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 27 Dec 2026 09:59:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
